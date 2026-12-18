@@ -1,0 +1,44 @@
+:root { color-scheme: light; }
+    html, body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f4f6fb;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .checker-bg {
+      background-image:
+        linear-gradient(45deg, #e2e8f0 25%, transparent 25%),
+        linear-gradient(-45deg, #e2e8f0 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #e2e8f0 75%),
+        linear-gradient(-45deg, transparent 75%, #e2e8f0 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+      background-color: #f8fafc;
+    }
+    input[type="range"] { accent-color: #3730a3; }
+    .tab-btn.active {
+      background-color: #312e81;
+      color: #ffffff;
+      box-shadow: 0 1px 3px rgba(49, 46, 129, 0.25);
+    }
+    .doc-pill.active {
+      background-color: #eef2ff;
+      border-color: #4f46e5;
+      color: #312e81;
+    }
+    .toast-enter { animation: toastSlide 0.22s ease-out forwards; }
+    @keyframes toastSlide {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .drop-active {
+      border-color: #4f46e5 !important;
+      background-color: #eef2ff !important;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .drawer-enter { animation: drawerSlide 0.2s ease-out forwards; }
+    @keyframes drawerSlide {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }

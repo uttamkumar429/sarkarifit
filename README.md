@@ -1,5 +1,7 @@
 # FormReady India — 2026 Govt Exam Form & Document Resizer Hub
 
+**Live Demo:** https://formready-india-steel.vercel.app
+
 A **100% browser-based, privacy-first SaaS web app** that helps Indian competitive exam aspirants resize photos, clean up smartphone-captured signatures, merge & compress certificate PDFs under strict KB limits, print passport photo sheets, and bundle everything into a single ZIP — with **zero server uploads**.
 
 ## Key Features
@@ -23,7 +25,9 @@ A **100% browser-based, privacy-first SaaS web app** that helps Indian competiti
 ## Project Structure
 ```text
 formready-india/
-├── index.html       # Complete app + SEO metadata + PWA registration
+├── index.html       # Clean semantic HTML + SEO metadata + PWA registration
+├── styles.css       # Custom UI styles, checker background & animations
+├── app.js           # Exam presets, Canvas resizer, PDF compressor & ZIP kit
 ├── icon.svg         # App icon & favicon
 ├── manifest.json    # PWA web app manifest
 ├── sw.js            # Service Worker for app-shell caching
