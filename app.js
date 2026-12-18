@@ -407,7 +407,7 @@ const I18N = {
       ctx.font = '700 42px Inter, Arial, sans-serif';
       ctx.fillText('SAMPLE MARKSHEET / CERTIFICATE', 500, 180);
       ctx.fillStyle = '#475569'; ctx.font = '500 22px Inter, Arial, sans-serif';
-      ctx.fillText('Generated locally for FormReady PDF compression testing', 500, 230);
+      ctx.fillText('Generated locally for SarkariFit PDF compression testing', 500, 230);
       ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(120, 275); ctx.lineTo(880, 275); ctx.stroke();
       ctx.textAlign = 'left'; ctx.fillStyle = '#0f172a'; ctx.font = '600 26px Inter, Arial, sans-serif';
       const rows = [
@@ -841,7 +841,7 @@ const I18N = {
       const url = URL.createObjectURL(zipBlob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `formready_exam_kit_${state.selectedExamId}_2026.zip`;
+      a.download = `sarkarifit_exam_kit_${state.selectedExamId}_2026.zip`;
       document.body.appendChild(a);
       a.click();
       a.remove();

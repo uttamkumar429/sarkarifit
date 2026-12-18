@@ -1,6 +1,6 @@
-# FormReady India — 2026 Govt Exam Form & Document Resizer Hub
+# SarkariFit — 2026 Govt Exam Form & Document Resizer Hub
 
-**Live Demo:** https://formready-india-steel.vercel.app
+**Live Demo:** https://sarkarifit-india.vercel.app
 
 A **100% browser-based, privacy-first SaaS web app** that helps Indian competitive exam aspirants resize photos, clean up smartphone-captured signatures, merge & compress certificate PDFs under strict KB limits, print passport photo sheets, and bundle everything into a single ZIP — with **zero server uploads**.
 
@@ -55,7 +55,7 @@ formready-india/
 2. Choose `formready-india` and deploy with default static settings.
 
 ## Resume Bullet Points (Copy-Paste Ready)
-- **FormReady India (Live SaaS Utility):** Engineered a zero-upload, privacy-first exam document studio using HTML5 Canvas, jsPDF, and JSZip supporting 9+ Indian exam presets with bilingual (`EN/HI`) UI and PWA installability.
+- **SarkariFit (Live SaaS Utility):** Engineered a zero-upload, privacy-first exam document studio using HTML5 Canvas, jsPDF, and JSZip supporting 9+ Indian exam presets with bilingual (`EN/HI`) UI and PWA installability.
 - Implemented a **binary-search JPEG/WebP compression algorithm** and standard **JPEG COM (`0xFF 0xFE`) header padding** to guarantee strict portal file-size compliance (e.g., Railway RRB `30–49 KB` signatures) with zero image distortion.
 - Built client-side **signature shadow-removal thresholding**, multi-page certificate **PDF compression** (`≤ 150 KB`), and **bulk ZIP bundling** on a $0-cost static edge architecture.
 
