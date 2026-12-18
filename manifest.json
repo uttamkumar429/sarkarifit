@@ -1,0 +1,17 @@
+{
+  "name": "FormReady India — Exam Form & Document Resizer",
+  "short_name": "FormReady",
+  "description": "Privacy-first 2026 Indian govt exam photo, signature, PDF compressor and bulk ZIP kit studio.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#312e81",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
