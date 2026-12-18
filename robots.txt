@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://formready-india.vercel.app/sitemap.xml
+Sitemap: https://formready-india-steel.vercel.app/sitemap.xml
